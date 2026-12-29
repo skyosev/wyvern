@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { isUniqueViolation } from 'laravel'
+import { isUniqueViolation } from 'wyvern-framework'
 import { Post } from '#app/models/post.ts'
 import { PostFactory } from '../database/factories/post.ts'
 import { UserFactory } from '../database/factories/user.ts'

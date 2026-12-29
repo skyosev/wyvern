@@ -1,4 +1,4 @@
-import { createApp } from 'laravel'
+import { createApp } from 'wyvern-framework'
 import { config } from '../config/app.ts'
 import { migrations } from '../database/migrations/index.ts'
 import { seedDatabase } from '../database/seeders/index.ts'

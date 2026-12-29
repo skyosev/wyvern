@@ -1,4 +1,4 @@
-import { id, model, string, timestamp } from 'laravel'
+import { id, model, string, timestamp } from 'wyvern-framework'
 import { Post } from '#app/models/post.ts'
 
 export class User extends model('users', {

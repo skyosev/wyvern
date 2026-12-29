@@ -1,5 +1,5 @@
 {
-  "name": "app",
+  "name": "wyvern",
   "private": true,
   "type": "module",
   "engines": {
@@ -11,10 +11,10 @@
   "scripts": {
     "dev": "node --watch main.ts serve",
     "test": "node main.ts test",
-    "types:check": "tsc -p tsconfig.json && tsc -p tsconfig.server.json && laravel-syntax tsconfig.server.json"
+    "types:check": "tsc -p tsconfig.json && tsc -p tsconfig.server.json && wyvern-syntax tsconfig.server.json"
   },
   "dependencies": {
-    "laravel": "file:../typescript-framework"
+    "wyvern-framework": "file:../wyvern-framework"
   },
   "devDependencies": {
     "@types/node": "26.6.12",

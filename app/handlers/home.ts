@@ -1,3 +1,3 @@
 export function home(): Response {
-  return new Response('Laravel')
+  return new Response('Wyvern')
 }

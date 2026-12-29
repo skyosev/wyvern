@@ -1,4 +1,4 @@
-import { createTest } from 'laravel/testing'
+import { createTest } from 'wyvern-framework/testing'
 import { app } from '../bootstrap/app.ts'
 
 // In a test file, put no top-level `await` after the first test. `npm test` ends a file as soon as the tests that are

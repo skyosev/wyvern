@@ -1,4 +1,4 @@
-import { schema } from 'laravel'
+import { schema } from 'wyvern-framework'
 
 export async function createUsersTable(): Promise<void> {
   await schema.create('users', (table) => {

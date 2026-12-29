@@ -1,4 +1,4 @@
-import type { AppConfig } from 'laravel'
+import type { AppConfig } from 'wyvern-framework'
 
 export const config: AppConfig = {
   // The addresses of your load balancers and proxies, such as '10.0.0.5' or '10.0.0.0/8'. Only their

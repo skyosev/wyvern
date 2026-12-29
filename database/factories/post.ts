@@ -1,4 +1,4 @@
-import { factory } from 'laravel'
+import { factory } from 'wyvern-framework'
 import { Post } from '#app/models/post.ts'
 import { UserFactory } from './user.ts'
 
