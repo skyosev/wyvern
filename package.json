@@ -10,7 +10,7 @@
   },
   "scripts": {
     "dev": "node --watch main.ts serve",
-    "test": "node --test --test-force-exit \"tests/**/*.test.ts\"",
+    "test": "node main.ts test",
     "types:check": "tsc -p tsconfig.json && tsc -p tsconfig.server.json && laravel-syntax tsconfig.server.json"
   },
   "dependencies": {
