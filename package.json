@@ -1,0 +1,23 @@
+{
+  "name": "app",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "imports": {
+    "#app/*": "./app/*"
+  },
+  "scripts": {
+    "dev": "node --watch main.ts serve",
+    "test": "node --test --test-force-exit \"tests/**/*.test.ts\"",
+    "types:check": "tsc -p tsconfig.json && tsc -p tsconfig.server.json && laravel-syntax tsconfig.server.json"
+  },
+  "dependencies": {
+    "laravel": "file:../typescript-framework"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  }
+}
