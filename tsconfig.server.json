@@ -12,5 +12,5 @@
     "skipLibCheck": true
   },
   "include": ["**/*.ts", "**/*.tsx"],
-  "exclude": ["node_modules", "public", "resources", "vite.config.ts", "bootstrap/pages.gen.ts"]
+  "exclude": ["node_modules", "public", "docs", "resources", "vite.config.ts", "bootstrap/pages.gen.ts"]
 }

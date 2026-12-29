@@ -3,3 +3,4 @@ node_modules
 public/build
 bootstrap/pages.gen.ts
 *.log
+docs/process/
